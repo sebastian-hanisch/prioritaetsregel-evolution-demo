@@ -643,7 +643,9 @@ der Zufallszüge steht im Quelltext (`prg_tree.py`, `prg_search.py`).
 **Literatur.** Burke u. a. (2013), Hyper-heuristics: a survey of the state of the art, Journal of the Operational Research Society 64(12), 1695–1724
 (Einordnung: Erzeugung, konstruktiv, offline). Branke, Nguyen, Pickardt, Zhang (2016), Automated design of production scheduling heuristics: a review,
 IEEE Transactions on Evolutionary Computation 20(1), 110–124 (Training und Test trennen; begrenzte Gültigkeit gleicher Auswertungszahlen). Die
-ATC-Regel geht auf Vepsalainen und Morton (1987) zurück; die Form hier ist die verbreitete Einmaschinenform, der Primärtext wurde nicht gelesen.
+ATC-Regel wird Vepsalainen und Morton (1987) zugeschrieben (zitiert nach A. S. M. Martins, Masterarbeit 2023; der Aufsatz von 1987 ist nicht selbst
+gelesen). Eine exponentielle Form mit einem Einstellwert k und der mittleren Dauer steht schon bei Morton und Rachamadugu (1982), Myopic Heuristics
+for the Single Machine Weighted Tardiness Problem, CMU-RI-TR-83-9 (dort Variante H3, mit k im Zähler statt wie hier im Nenner).
 Zhang u. a. (2024), arXiv 2407.10873 (Basislinien bei der Heuristiksuche mit Sprachmodellen).
         """
     )

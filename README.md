@@ -1,7 +1,6 @@
 # Prioritätsregeln erzeugen: Genetische Programmierung gegen ATC(k) – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-prioritaetsregel-evolution-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-prioritaetsregel-evolution-demo.streamlit.app/)**
 
 Stück der Linie „Hyperheuristiken erklärt“ unter den „Konzepten“ der Website „Sebastian Hanisch – Operations Research und Machine Learning“. Die Linie beginnt mit Verfahren, die während der Suche aus gegebenen Heuristiken **auswählen** (Stück „Hyperheuristik“, an einer Rundtour). Dieses Stück ist ein Kontrast dazu und die erste Demo der Linie, die eine Heuristik **erzeugt**: Ein Suchverfahren baut aus Bausteinen eine Prioritätsregel, vorab auf Trainingsinstanzen, und wendet sie danach ohne Suche an (nach Burke u. a. 2013: Erzeugung, konstruktiv, offline).
 
@@ -87,13 +86,12 @@ Für alle Zeilen gilt: eigene Umsetzung, 20 Trainingsinstanzen, 20 Läufe je Zel
 - **Regime groß:** die Referenz ist nicht bewiesen optimal, der Regret dort eine Untergrenze; (1+1)-Suche, Zufallssuche und GP mit exp sind dort nicht gemessen.
 - **Regret als Verhältnis der Summen:** einzelne teure Instanzen können ihn bestimmen (in groß W ist die Summe der Referenz über 80 Instanzen nur 28 922). Die App zeigt deshalb zusätzlich den Median des Regrets je Instanz und den Anteil der Testinstanzen, auf denen die Regel höchstens so viel kostet wie ATC(k).
 - **Statistik:** 20 Läufe je Zelle teilen sich dieselben Testinstanzen; die Streuung der Testinstanzen steckt nicht in den Läufen. Kein Ausgleich für Mehrfachvergleiche; „gleich“ heißt nicht entschieden, nicht gleich gut; das Urteil für groß E liegt mit −1,16 Prozentpunkten nahe an der Schwelle von einem Prozentpunkt.
-- **ATC mit k aus 11 Werten.** Ein feineres Gitter ist nicht gemessen. Die ATC-Formel ist die verbreitete Einmaschinenform (Vepsalainen und Morton 1987; Rachamadugu und Morton 1982); die Primärtexte wurden nicht gelesen.
+- **ATC mit k aus 11 Werten.** Ein feineres Gitter ist nicht gemessen. Die ATC-Formel ist die Einmaschinenform der Regel, die Vepsalainen und Morton (1987) zugeschrieben wird (zitiert nach Martins 2023; der Aufsatz von 1987 ist nicht selbst gelesen).
 - **Auswertungen als Zähleinheit:** Knotenauswertungen sind eine Formel (Knoten × Instanzen × n(n+1)/2), keine Messung; Rechenzeiten nennt die Demo nicht.
-- **Linux-Lauf der Tests steht aus** (nur unter Windows gelaufen).
 
 ## Quellen
 
-Burke, Gendreau, Hyde, Kendall, Ochoa, Özcan, Qu (2013), „Hyper-heuristics: a survey of the state of the art“, Journal of the Operational Research Society 64(12), S. 1695 bis 1724 (Einordnung: Erzeugung, konstruktiv, offline). Branke, Nguyen, Pickardt, Zhang (2016), „Automated design of production scheduling heuristics: a review“, IEEE Transactions on Evolutionary Computation 20(1), S. 110 bis 124 (Training und Test trennen; begrenzte Gültigkeit gleicher Auswertungszahlen). Die ATC-Regel geht auf Vepsalainen und Morton (1987) zurück, die Form hier ist die verbreitete Einmaschinenform (auch Rachamadugu und Morton 1982); die Primärtexte wurden nicht gelesen. Zhang u. a. (2024), arXiv 2407.10873 (Basislinien bei der Heuristiksuche mit Sprachmodellen). Titel und Seitenangaben stehen auch im Expander „📐 Mathematische Formulierung“ der App.
+Burke, Gendreau, Hyde, Kendall, Ochoa, Özcan, Qu (2013), „Hyper-heuristics: a survey of the state of the art“, Journal of the Operational Research Society 64(12), S. 1695 bis 1724 (Einordnung: Erzeugung, konstruktiv, offline). Branke, Nguyen, Pickardt, Zhang (2016), „Automated design of production scheduling heuristics: a review“, IEEE Transactions on Evolutionary Computation 20(1), S. 110 bis 124 (Training und Test trennen; begrenzte Gültigkeit gleicher Auswertungszahlen). Die ATC-Regel wird Vepsalainen und Morton (1987), „Priority rules for job shops with weighted tardiness costs“, Management Science 33(8), S. 1035 bis 1047, zugeschrieben (zitiert nach A. S. M. Martins, „Backward Scheduling Constructive Heuristics for the Single Machine Weighted Tardiness Scheduling Problem“, Masterarbeit 2023; der Aufsatz von 1987 ist nicht selbst gelesen). T. E. Morton und R. M. V. Rachamadugu (1982), „Myopic Heuristics for the Single Machine Weighted Tardiness Problem“, CMU-RI-TR-83-9, Carnegie-Mellon University, beschreiben schon eine exponentielle Form mit einem Einstellwert k und der mittleren Dauer (dort Variante H3, mit k im Zähler statt wie hier im Nenner). Zhang u. a. (2024), arXiv 2407.10873 (Basislinien bei der Heuristiksuche mit Sprachmodellen). Titel und Seitenangaben stehen auch im Expander „📐 Mathematische Formulierung“ der App.
 
 ## Tests
 
